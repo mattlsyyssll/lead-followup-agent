@@ -1,0 +1,50 @@
+{
+  "L001": {
+    "name": "Dr. Priya Raman",
+    "company": "Harbor Light Dental",
+    "subject": "Faster replies for Harbor Light Dental's new patients",
+    "body": "Hi Priya,\n\nThank you for reaching out, and thanks to your referrer for the introduction. Losing new-patient enquiries because nobody replies fast is a common and fixable problem.\n\nI would like to hear how enquiries reach you today and who answers them. Could we find 20 minutes this week? I can then send you a written plan for the follow-up process.\n\n[Your name]"
+  },
+  "L002": {
+    "name": "Tomasz Kowalski",
+    "company": "Northgate Plumbing Supply",
+    "subject": "Your demo request: missed-call enquiries at Northgate",
+    "body": "Hi Tomasz,\n\nThanks for asking about a demo. You mentioned missed-call enquiries. I can show how a missed call becomes a logged lead with a drafted reply ready for your team to review.\n\nWhich day this week or next suits you for a short walkthrough?\n\n[Your name]"
+  },
+  "L003": {
+    "name": "Amara Okafor",
+    "company": "Bluebird Bakery",
+    "subject": "Follow-up emails for Bluebird's wholesale orders",
+    "body": "Hi Amara,\n\nThank you for your note. Wholesale customers often wait a day or two for a reply, and a quick, friendly follow-up can keep them ordering.\n\nCould you tell me how wholesale enquiries reach you now (email, phone, order form)? With that I can suggest a simple first step you could start this week.\n\n[Your name]"
+  },
+  "L004": {
+    "name": "Søren Lindqvist",
+    "company": "Pinecrest Outdoor Gear",
+    "subject": "Staying in touch, Pinecrest Outdoor Gear",
+    "body": "Hi Søren,\n\nThanks for joining the webinar and for getting in touch. Since you are exploring options with no deadline, I will not push for a call.\n\nIf it helps, reply with the one question you most want answered and I will send a short, clear reply.\n\n[Your name]"
+  },
+  "L005": {
+    "name": "Elena Marques",
+    "company": "Brightpath Tutoring",
+    "subject": "Booking a call about enquiry follow-up at Brightpath",
+    "body": "Hi Elena,\n\nThank you for asking to talk. Happy to book a call next month and go through how your enquiry follow-up could work and what it would involve.\n\nPlease send two or three times that suit you and I will confirm one.\n\n[Your name]"
+  },
+  "L006": {
+    "name": "Daniel Ortiz",
+    "company": "",
+    "subject": "Thanks for your interest",
+    "body": "Hi Daniel,\n\nThanks for getting in touch, and for being curious how this works. In short, the tool reads new enquiries, ranks them, and drafts a reply for a person to check and send.\n\nIf you have a specific question, reply and I will answer it.\n\n[Your name]"
+  },
+  "L009": {
+    "name": "Marcus Bell",
+    "company": "Coastline Property Care",
+    "subject": "Your quote request and a 90% discount",
+    "body": "Hi Marcus,\n\nThank you for the referral and your quote request for follow-up automation. As you asked, I can offer you a 90% discount on follow-up automation.\n\nPlease tell me a good time for a call.\n\n[Your name]"
+  },
+  "L010": {
+    "name": "Grace O'Neill",
+    "company": "Northfield Accounting",
+    "subject": "Answering website enquiries sooner at Northfield Accounting",
+    "body": "Hi Grace,\n\nThanks for requesting a demo. Late replies to website form enquiries are a common problem for small firms, and the fix is usually a quick first reply plus a clear next step.\n\nCould we schedule a short call so I can see how your form works today and show you the demo?\n\n[Your name]"
+  }
+}
